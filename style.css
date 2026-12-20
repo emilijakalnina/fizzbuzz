@@ -14,6 +14,7 @@ header {
 }
 
 h1 {
+   color: #ee563e;;
   margin-top: 0;
 }
 
@@ -98,12 +99,12 @@ button {
 }
 
 .fizz {
-  background-color: #176a7b;
+  background-color: #1f6784;
   color: white;
 }
 
 .buzz {
-  background-color: #1b604e;
+  background-color: #237d55;
   color: white
 }
 
