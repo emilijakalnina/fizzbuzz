@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FizzBuzz Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>FizzBuzz Generator</h1>
+
+    <div class="controls">
+      <label>
+        Starting value
+        <input type="number" id="startValue" value="1">
+      </label>
+
+      <label>
+        Ending value
+        <input type="number" id="endValue" value="100">
+      </label>
+
+      <label>
+        Fizz value
+        <input type="number" id="fizzValue" value="3">
+      </label>
+
+      <label>
+        Buzz value
+        <input type="number" id="buzzValue" value="5">
+      </label>
+    </div>
+
+    <div class="buttons">
+      <button id="generateBtn">Generate divs</button>
+      <button id="clearBtn">Clear all</button>
+    </div>
+
+    <p id="message" aria-live="polite"></p>
+  </header>
+
+  <main id="grid"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
