@@ -61,7 +61,7 @@ button {
 
 #grid {
   display: grid;
-  grid-template-columns: repeat(1, var(--cell-size));   /* mobile: 1 column */
+  grid-template-columns: repeat(1, var(--cell-size));   
   gap: 8px;
   justify-content: center;
 }
